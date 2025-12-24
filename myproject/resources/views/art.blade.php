@@ -43,7 +43,7 @@
 
     <div class="works-footer">
         <a href="/" class="back-link">← Вернуться на главную</a>
-        <p class="telegram-invite">Больше работ в моём <a href="#">Telegram</a></p>
+        <p class="telegram-invite">Больше работ в моём <a href="https://t.me/hammelyArt">Telegram</a></p>
     </div>
 </div>
 
