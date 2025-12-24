@@ -2,28 +2,32 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\ContactModel;
 use Illuminate\Http\Request;
 
 class MainController extends Controller
 {
     public function home() 
     {
-        return view(view: 'home');
+        return view('home');
     }
 
     public function about() 
     {
-        return view(view: 'about');
+        return view('about');
     }
 
     public function art() 
     {
-        return view(view: 'art');
+        return view('art');
     }
 
     public function review() 
     {
-        return view(view: 'review');
+        // Исправленная строка:
+        $reviews = ContactModel::all();
+        
+        return view('review', ['reviews' => $reviews]);
     }
 
     public function review_check(Request $request) 
@@ -33,6 +37,14 @@ class MainController extends Controller
             'subject' => 'required|min:4|max:100',
             'message' => 'required|min:15|max:500'
         ]);
-    }
 
+        $review = new ContactModel();
+        $review->email = $request->input('email');
+        $review->subject = $request->input('subject');
+        $review->message = $request->input('message');
+
+        $review->save();
+
+        return redirect('/review');
+    }
 }
