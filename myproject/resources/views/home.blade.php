@@ -12,8 +12,8 @@
         </p>
         <div class="links-section">
             <p>Подробнее обо мне на странице <a href="/about" class="minimal-link">Обо мне</a></p>
-            <p>Мои работы можете увидеть на странице <a href="/works" class="minimal-link">Мои работы</a></p>
-            <p>Вы можете оставить отзыв на странице <a href="/reviews" class="minimal-link">Отзывы</a></p>
+            <p>Мои работы можете увидеть на странице <a href="/art" class="minimal-link">Мои работы</a></p>
+            <p>Вы можете оставить отзыв на странице <a href="/review" class="minimal-link">Отзывы</a></p>
         </div>
     </div>
 </div>

@@ -1,13 +1,10 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\MainController;
 
-Route::get(uri:'/', action:'MainController@home');
-
-Route::get(uri:'/about', action:'MainController@about');
-
-Route::get(uri:'/art', action:'MainController@art');
-
-//Route::get('/user/{id}/{name}', function ($id, $name) {
-//    return 'ID: '.$id.'. Name: '.$name;
-//});
+Route::get('/', [MainController::class, 'home']);
+Route::get('/about', [MainController::class, 'about']);
+Route::get('/art', [MainController::class, 'art']);
+Route::get('/review', [MainController::class, 'review']);
+Route::post('/review/check', [MainController::class, 'review_check']);

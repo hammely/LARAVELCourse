@@ -19,7 +19,7 @@
                 <li><a href="/about" class="nav-link px-2 link-secondary">Обо мне</a></li> 
                 <li><a href="/art" class="nav-link px-2 link-secondary">Мои работы</a></li>  
             </ul> <div class="col-md-3 text-end"> 
-                <button type="button" class="btn btn-light rounded-pill px-3" href="/review">Отзывы</button> 
+                <a href="/review" class="btn btn-light rounded-pill px-3">Отзывы</a> 
             </div> 
         </header> 
     </div>
